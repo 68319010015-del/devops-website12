@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary-dark: #523052;
+  --accent: #702f60;
+  --bg-light: #f4f5fc;
+  --footer-bg: #552742;
+  --text-dark: #334155;
+  --text-muted: #64748b;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Prompt', sans-serif;
+}
+
+body {
+  color: var(--text-dark);
+  background-color: var(--white);
+  line-height: 1.6;
+}
+
+.hero {
+  position: relative;
+  background: linear-gradient(135deg, #a63793 0%, #d672c6 50%, #c20fa4 100%);
+  color: var(--white);
+  text-align: center;
+  padding: 60px 20px;
+  overflow: hidden;
+}
+
+.hero::before,
+.hero::after {
+  content: '';
+  position: absolute;
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero::before {
+  width: 140px;
+  height: 140px;
+  bottom: -60px;
+  left: -30px;
+}
+
+.hero::after {
+  width: 120px;
+  height: 120px;
+  top: -50px;
+  right: -25px;
+}
+
+.logo-box {
+  width: 68px;
+  height: 68px;
+  background-color: var(--white);
+  color: var(--primary-dark);
+  font-size: 1.6rem;
+  font-weight: 700;
+  border-radius: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hero h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin-bottom: 24px;
+}
+
+.btn-hero {
+  display: inline-block;
+  background-color: var(--white);
+  color: var(--primary-dark);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 10px 28px;
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease;
+}
+
+.btn-hero:hover {
+  transform: translateY(-2px);
+}
+
+section {
+  padding: 64px 20px;
+  text-align: center;
+}
+
+.section-title {
+  color: var(--primary-dark);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.section-divider {
+  width: 48px;
+  height: 3px;
+  background-color: var(--accent);
+  border-radius: 2px;
+  margin: 0 auto 28px;
+}
+
+.about p {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+/* Courses */
+.courses {
+  background-color: var(--bg-light);
+}
+
+.course-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.course-card {
+  background-color: var(--white);
+  width: 280px;
+  padding: 36px 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(79, 70, 229, 0.08);
+  border-bottom: 3px solid var(--accent);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(79, 70, 229, 0.14);
+}
+
+.icon-box {
+  width: 52px;
+  height: 52px;
+  background-color: #eef2ff;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.course-card h3 {
+  color: var(--primary-dark);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+footer {
+  background-color: var(--footer-bg);
+  color: var(--white);
+  text-align: center;
+  padding: 32px 20px;
+}
+
+footer h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+footer p {
+  font-size: 0.8rem;
+  color: #cbd5e1;
+}
